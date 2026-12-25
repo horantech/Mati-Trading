@@ -42,7 +42,7 @@ export function SectionHeading({
         </Reveal>
       )}
       <Reveal delay={80}>
-        <h2 className={`mt-5 font-display text-4xl leading-[1.08] tracking-tight text-balance md:text-5xl lg:text-[3rem] ${tone === "dark" ? "text-ivory" : "text-coal-900"} font-extrabold`}>
+        <h2 className={`mt-5 font-display text-4xl leading-[1.08] tracking-tight text-balance md:text-5xl lg:text-[3rem] ${tone === "dark" ? "text-ivory" : "text-coal-900"} font-bold`}>
           {title}
         </h2>
       </Reveal>
@@ -128,7 +128,7 @@ export function PageHero({
             <span className="h-px w-8 bg-current opacity-70" aria-hidden />
             {eyebrow}
           </p>
-          <h1 className="rise mt-6 font-display text-[2.1rem] leading-[1.06] tracking-tight text-ivory text-balance sm:text-5xl md:text-6xl font-extrabold" style={{ "--rise-delay": "120ms" } as React.CSSProperties}>
+          <h1 className="rise mt-6 font-display text-[2.5rem] leading-[1.05] tracking-tight text-ivory text-balance sm:text-5xl md:text-6xl font-bold" style={{ "--rise-delay": "120ms" } as React.CSSProperties}>
             {title}
           </h1>
           {lead && (
@@ -175,7 +175,7 @@ export function CtaBand({
             </Reveal>
           )}
           <Reveal delay={80}>
-            <h2 className="mt-5 font-display text-4xl leading-[1.08] text-ivory text-balance md:text-6xl font-extrabold tracking-tight">{title}</h2>
+            <h2 className="mt-5 font-display text-4xl leading-[1.08] text-ivory text-balance md:text-6xl font-bold tracking-tight">{title}</h2>
           </Reveal>
           <Reveal delay={160}>
             <p className="mt-6 text-lg leading-relaxed text-ivory/70 text-pretty">{body}</p>

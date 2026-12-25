@@ -55,7 +55,7 @@ export default async function About({ params }: Props) {
               <Reveal as="li" key={item.tag} delay={i * 100} className="relative border-l border-accent/25 pb-12 pl-8 lg:border-l-0 lg:pb-0 lg:pl-0 lg:pr-8">
                 <span className={`absolute top-0 -left-[7.5px] h-[15px] w-[15px] rotate-45 border border-accent lg:left-0 ${i === a.timeline.items.length - 1 ? "bg-accent" : "bg-coal-950"}`} aria-hidden />
                 <p className="eyebrow text-accent-light lg:mt-10">{item.tag}</p>
-                <h3 className="mt-3 font-display text-2xl text-ivory font-extrabold tracking-tight">{item.title}</h3>
+                <h3 className="mt-3 font-display text-2xl text-ivory font-bold tracking-tight">{item.title}</h3>
                 <p className="mt-3 text-sm leading-relaxed text-ivory/60 text-pretty">{item.body}</p>
               </Reveal>
             ))}
@@ -71,7 +71,7 @@ export default async function About({ params }: Props) {
           {[a.mission, a.vision].map((m, i) => (
             <Reveal key={m.title} delay={i * 120} className="bg-sand p-10 md:p-14">
               <Mark className="h-9 w-auto text-coal-950" />
-              <h2 className="mt-8 font-display text-3xl text-coal-900 font-extrabold tracking-tight">{m.title}</h2>
+              <h2 className="mt-8 font-display text-3xl text-coal-900 font-bold tracking-tight">{m.title}</h2>
               <p className="mt-5 text-lg leading-relaxed text-ink/70 text-pretty">{m.body}</p>
             </Reveal>
           ))}
@@ -88,7 +88,7 @@ export default async function About({ params }: Props) {
           <dl className="grid gap-x-10 gap-y-12 sm:grid-cols-2 lg:col-span-7 lg:col-start-6">
             {a.values.items.map((v, i) => (
               <Reveal key={v.title} delay={i * 90} className="border-t border-accent/50 pt-7">
-                <dt className="flex items-baseline gap-4 font-display text-2xl text-coal-900 font-extrabold tracking-tight">
+                <dt className="flex items-baseline gap-4 font-display text-2xl text-coal-900 font-bold tracking-tight">
                   <span className="text-xs font-semibold tracking-[0.2em] text-accent-dark">0{i + 1}</span>
                   <span className="min-w-0">{v.title}</span>
                 </dt>
@@ -114,7 +114,7 @@ export default async function About({ params }: Props) {
                 <div className="relative aspect-[4/5] overflow-hidden rounded-sm bg-[radial-gradient(120%_90%_at_30%_10%,#2a2a2d,#141415_55%,#0b0b0c)]">
                   <Mark className="absolute top-1/2 left-1/2 w-1/3 -translate-x-1/2 -translate-y-1/2 text-white opacity-30" />
                 </div>
-                <h3 className="mt-5 font-display text-xl text-coal-900 font-extrabold tracking-tight">{m.name}</h3>
+                <h3 className="mt-5 font-display text-xl text-coal-900 font-bold tracking-tight">{m.name}</h3>
                 <p className="mt-1 text-sm tracking-wide text-accent-dark">{m.role}</p>
               </Reveal>
             ))}
