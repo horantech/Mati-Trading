@@ -1,6 +1,6 @@
-# Mati Trading PLC — Website
+# DMIT Investment & Trade PLC — Website
 
-Corporate website for **Mati Trading PLC**, a diversified Ethiopian trading company with seven business lines (client: Sibu Trading PLC). The site is in English, Amharic and Afaan Oromo.
+Corporate website for **DMIT Investment & Trade PLC** (formerly Mati Trading PLC), a diversified Ethiopian trading company with seven business lines. The coffee line keeps the Mati Coffee name. The site is in English, Amharic and Afaan Oromo.
 
 Built by Horan Technologies with Next.js 15, Tailwind CSS 4 and TypeScript, exported as a fully static site.
 
@@ -47,10 +47,13 @@ The form posts to [FormSubmit](https://formsubmit.co) and delivers to `site.form
 
 ## Brand
 
-- **Mark:** the Highland Bean ribbon M from the *Mati Coffee Brand Identity 2026*. It was extracted from the source PDF as vector outlines with the original gradients (`public/brand/mati-mark-gold.svg`), plus a single-colour version (`mati-mark-mono.svg`).
-- **Corporate palette:** Deep Navy `#14243D`, Midnight `#0C1626`, Heritage Gold `#BF995A`, Sand `#EDE3D1`.
-- **Coffee palette:** Espresso Night `#241206`, Roasted Umber `#7A4B2E`, Coffee Gold `#D08A36`, Highland Cream `#F9ECD8`, Forest `#1E4D3B`.
-- **Type (Sibu corporate spec):** Montserrat throughout. ExtraBold for the MATI wordmark, SemiBold with 32% tracking for TRADING PLC, Bold for headlines, Regular for body text. Noto Sans Ethiopic for Amharic.
+Source: *DMIT Brand Identity Presentation* (Horan Technologies, December 2026), direction **03 Step**.
+
+- **Logo:** the Step mark (a bold D whose open space is an arrow, climbing out of two yellow stairs) with the DMIT wordmark and INVESTMENT & TRADE PLC descriptor. Vector outlines were extracted from the primary-logo slide into `src/components/Logo.tsx`. The D and lettering use `currentColor` (white on dark, black on light). The stairs stay Yellow, and turn white on a yellow background, as in the brand deck.
+- **Icons:** `public/brand/favicon.svg` and `apple-touch-icon.png` follow the app-icon use: a white mark on a black rounded square.
+- **Palette:** Yellow `#FDCB38` and Black `#0B0B0C` lead, with Tint `#FFE48F`, Soft `#F6F4EE` (page background) and White. In code: `coal-*` for the blacks, `accent` / `accent-light` for Yellow / Tint. `accent-dark` `#7F5C00` is a darker yellow for accent text on light backgrounds, because Yellow on Soft is unreadable.
+- **Type:** Unbounded (variable) for headlines, labels and buttons, as the brand specifies. Body copy stays in Montserrat because Unbounded is a wide display face that tires the eye in long paragraphs. Noto Sans Ethiopic for Amharic. Heading sizes run about 10% under Tailwind's defaults to suit the wide face.
+- **Coffee palette (Mati Coffee):** Espresso Night `#241206`, Roasted Umber `#7A4B2E`, Coffee Gold `#D08A36`, Highland Cream `#F9ECD8`, Forest `#1E4D3B`. These are used for a few coffee-page details and the forest-toned photo placeholders.
 
 ## Content to confirm with the client
 
@@ -59,7 +62,7 @@ The form posts to [FormSubmit](https://formsubmit.co) and delivers to `site.form
 - [ ] Leadership names, roles and photos (About page)
 - [ ] Export markets listed on the homepage (Europe, Middle East, Asia, North America)
 - [ ] Coffee facts: altitude range, harvest months, grades offered
-- [ ] Cup of Excellence wording (currently "the family behind Mati")
+- [ ] Cup of Excellence wording (currently "the family behind Mati Coffee")
 - [ ] Native-speaker review of Amharic and Afaan Oromo copy (see notes below)
 - [ ] Final AI photography (see `docs/IMAGE_PROMPTS.md`)
 

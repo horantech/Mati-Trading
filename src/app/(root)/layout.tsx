@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 import type { Viewport } from "next";
 import { SiteShell } from "@/components/SiteShell";
 
-export const viewport: Viewport = { themeColor: "#0c1626" };
+export const viewport: Viewport = { themeColor: "#0b0b0c" };
 
 /** "/" serves the English site directly — English is the default language. */
 export default function RootLayout({ children }: { children: ReactNode }) {

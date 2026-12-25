@@ -3,10 +3,10 @@ import type { Dict } from "./en";
 
 const om: Dict = {
   meta: {
-    siteName: "Mati Trading PLC",
-    title: "Mati Trading PLC — Daldala amanamaa, Itoophiyaa keessatti ijaarame",
+    siteName: "DMIT Investment & Trade PLC",
+    title: "DMIT Investment & Trade PLC — Daldala amanamaa, Itoophiyaa keessatti ijaarame",
     description:
-      "Mati Trading PLC dhaabbata daldalaa Itoophiyaa damee hedduu qabuudha; alergii bunaa, misoomaa fi alergii albuudaa, galchii fayyaa beeyladaa fi meeshaalee elektirikaa, industirii qonnaa, ijaarsaa fi qabeenya manaa, akkasumas tajaajila gorsaa keessatti hojjeta.",
+      "DMIT Investment & Trade PLC dhaabbata daldalaa Itoophiyaa damee hedduu qabuudha; alergii bunaa, misoomaa fi alergii albuudaa, galchii fayyaa beeyladaa fi meeshaalee elektirikaa, industirii qonnaa, ijaarsaa fi qabeenya manaa, akkasumas tajaajila gorsaa keessatti hojjeta.",
   },
 
   nav: {
@@ -37,16 +37,16 @@ const om: Dict = {
       eyebrow: "Oromiyaa · Itoophiyaa · Gabaa addunyaa",
       title: "Daldala amanamaa.",
       titleAccent: "Itoophiyaa keessatti ijaarame.",
-      lead: "Mati Trading PLC dhaabbata Itoophiyaa damee hedduu qabuudha. Bunaa fi albuuda alatti ergina, meeshaalee fi dhiyeessii barbaachisoo biyya keessatti galchina, akkasumas industirii qonnaa, ijaarsaa fi tajaajila gorsaa irratti invastimantii goona.",
+      lead: "DMIT Investment & Trade PLC dhaabbata Itoophiyaa damee hedduu qabuudha. Bunaa fi albuuda alatti ergina, meeshaalee fi dhiyeessii barbaachisoo biyya keessatti galchina, akkasumas industirii qonnaa, ijaarsaa fi tajaajila gorsaa irratti invastimantii goona.",
       ctaPrimary: "Dameewwan daldalaa keenya ilaalaa",
       ctaSecondary: "Nu waliin hojjedhaa",
       scroll: "Gadi siqsaa",
     },
     intro: {
-      eyebrow: "Waa'ee Mati Trading",
+      eyebrow: "Waa'ee DMIT",
       title: "Dhaabbata tokko. Dameewwan daldalaa torba. Sadarkaa amantaa tokko.",
       body: [
-        "Mati Trading PLC alergii, galchii, oomishaa fi invastimantii maqaa tokko jalatti walitti fida. Dameen daldalaa tokkoon tokkoon garee ogeeyyii addaatiin hogganama; qabeenyi, seeraaf ajajamuu fi hariiroon dhaabbatichaa guutuu immoo isa deeggaru.",
+        "DMIT Investment & Trade PLC alergii, galchii, oomishaa fi invastimantii maqaa tokko jalatti walitti fida. Dameen daldalaa tokkoon tokkoon garee ogeeyyii addaatiin hogganama; qabeenyi, seeraaf ajajamuu fi hariiroon dhaabbatichaa guutuu immoo isa deeggaru.",
         "Oomishtoota Itoophiyaa bitattoota idil-addunyaa wajjin walitti hidhna, industiriiwwan Itoophiyaaf meeshaalee amanamoo dhiyeessina, akkasumas dameewwan biyya keessatti bu'aa itti fufiinsa qabu uuman keessatti invastimantii goona.",
       ],
       pillars: [
@@ -104,9 +104,9 @@ const om: Dict = {
   },
 
   about: {
-    meta: { title: "Waa'ee keenya", description: "Mati Trading PLC dhaabbata daldalaa Itoophiyaa damee hedduu qabu kan amanamummaa, qulqullinaa fi michummaa yeroo dheeraa irratti ijaarameedha." },
+    meta: { title: "Waa'ee keenya", description: "DMIT Investment & Trade PLC dhaabbata daldalaa Itoophiyaa damee hedduu qabu kan amanamummaa, qulqullinaa fi michummaa yeroo dheeraa irratti ijaarameedha." },
     hero: {
-      eyebrow: "Waa'ee Mati Trading",
+      eyebrow: "Waa'ee DMIT",
       title: "Dhaabbata daldalaa Itoophiyaa damee hedduu qabu.",
       lead: "Dameewwan daldalaa torba keessatti hojjenna — alergii fi galchii irraa hanga oomishaa, qabeenya manaa fi gorsaatti — hunda isaanii keessatti sadarkaa amantaa tokkoon.",
     },
@@ -114,7 +114,7 @@ const om: Dict = {
       eyebrow: "Eenyu akka taane",
       title: "Daldala irratti ijaarame. Itoophiyaa wajjin guddachaa jira.",
       body: [
-        "Mati Trading PLC dhaabbata Itoophiyaa waajjirri muummee isaa Magaalaa Shaggar, Oromiyaa ta'eedha. Dameewwan dinagdee Itoophiyaaf barbaachisoo ta'an keessatti ni daldalla, ni oomishna, invastimantiis ni goona.",
+        "DMIT Investment & Trade PLC dhaabbata Itoophiyaa waajjirri muummee isaa Magaalaa Shaggar, Oromiyaa ta'eedha. Dameewwan dinagdee Itoophiyaaf barbaachisoo ta'an keessatti ni daldalla, ni oomishna, invastimantiis ni goona.",
         "Hojiin keenya daldala alergii irraa jalqabe. Yeroo booda, hariiroon oomishtoota, bitattoota, dhiyeessitootaa fi qaamolee mootummaa wajjin ijaarre gara dameewwan haaraatti akka babal'annu nu dandeessise: alergii albuudaa, galchii yaala beeyladaa fi elektirikaa, horsiisa loon aannanii fi lukuu, ijaarsaa fi qabeenya manaa, akkasumas tajaajila gorsaa.",
         "Wanti daldaloota kanneen walitti hidhu akkaataa hojii keenyaati. Qulqullinaaf of eeggannoo goona, hojii keenya keessatti iftoomina qabna, michoota keenyaaf immoo yeroo dheeraaf kutannoo qabna.",
       ],
@@ -150,7 +150,7 @@ const om: Dict = {
     },
     leadership: {
       eyebrow: "Hoggansa",
-      title: "Namoota Mati duuba jiran.",
+      title: "Namoota DMIT duuba jiran.",
       lead: "Garee hoggansaa muuxannoo qabu kan daldala Itoophiyaa keessatti hidda gadi fagoo qabu. [Ibsi hoggantootaa ni mirkanaa'a.]",
       members: [
         { name: "[Maqaan ni mirkanaa'a]", role: "Hundeessaa fi Dura Taa'aa Boordii" },
@@ -323,7 +323,7 @@ const om: Dict = {
     award: {
       eyebrow: "Beekamtii",
       title: "Cup of Excellence, Itoophiyaa 2020",
-      body: "Bara 2020 maatiin Mati duuba jiru badhaasa biyyaalessaa Cup of Excellence, kabajaalee buna sadarkaa olaanaa keessatti olaanoo ta'an keessaa tokko, argateera.",
+      body: "Bara 2020 maatiin Mati Coffee duuba jiru badhaasa biyyaalessaa Cup of Excellence, kabajaalee buna sadarkaa olaanaa keessatti olaanoo ta'an keessaa tokko, argateera.",
     },
     offer: {
       eyebrow: "Bitattootaaf",
@@ -342,7 +342,7 @@ const om: Dict = {
   },
 
   contact: {
-    meta: { title: "Quunnamtii", description: "Waa'ee bunaa, albuudaa, dhiyeessii, pirojektootaa ykn michummaa irratti Mati Trading PLC quunnamaa." },
+    meta: { title: "Quunnamtii", description: "Waa'ee bunaa, albuudaa, dhiyeessii, pirojektootaa ykn michummaa irratti DMIT Investment & Trade PLC quunnamaa." },
     hero: {
       eyebrow: "Quunnamtii",
       title: "Haa mari'annu.",

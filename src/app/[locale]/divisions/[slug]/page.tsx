@@ -51,30 +51,30 @@ export default async function DivisionPage({ params }: Props) {
       <section className="bg-ivory py-24 md:py-36">
         <div className="container-x grid gap-16 lg:grid-cols-12 lg:items-center lg:gap-20">
           <div className="lg:col-span-6">
-            <Reveal className="text-gold-dark">
+            <Reveal className="text-accent-dark">
               <DivisionIcon slug={slug} className="h-10 w-10" />
             </Reveal>
             <Reveal delay={100}>
-              <p className="mt-8 font-display text-xl leading-snug font-medium tracking-tight text-navy-900 text-pretty md:text-[1.6rem] md:leading-[1.4]">{item.intro}</p>
+              <p className="mt-8 font-display text-xl leading-snug font-medium tracking-tight text-coal-900 text-pretty md:text-[1.6rem] md:leading-[1.4]">{item.intro}</p>
             </Reveal>
           </div>
           <Reveal delay={150} className="relative lg:col-span-5 lg:col-start-8">
-            <div className="absolute -right-4 -bottom-4 h-full w-full border border-gold/50 md:-right-6 md:-bottom-6" aria-hidden />
+            <div className="absolute -right-4 -bottom-4 h-full w-full border border-accent/50 md:-right-6 md:-bottom-6" aria-hidden />
             <Photo name={divisionImages[slug].detail} tone="sand" sizes="(min-width: 1024px) 40vw, 100vw" className="z-10 aspect-[4/5] rounded-sm" />
           </Reveal>
         </div>
       </section>
 
       {/* Offerings */}
-      <section className="grain relative overflow-hidden bg-navy-950 py-24 md:py-32">
+      <section className="grain relative overflow-hidden bg-coal-950 py-24 md:py-32">
         <div className="container-x relative">
           <SectionHeading eyebrow={item.name} title={d.offeringsTitle} tone="dark" />
           <ol className="mt-14 grid gap-4 md:grid-cols-3">
             {item.offerings.map((o, i) => (
-              <Reveal as="li" key={o.title} delay={i * 100} className="group relative overflow-hidden rounded-sm border border-gold/15 bg-white/[0.03] p-8 transition-colors duration-500 hover:border-gold/40 md:p-10">
-                <span className="font-display text-5xl font-extralight text-gold/60 transition-colors duration-500 group-hover:text-gold">0{i + 1}</span>
-                <h3 className="mt-8 font-display text-2xl text-crema font-bold tracking-tight">{o.title}</h3>
-                <p className="mt-3 leading-relaxed text-crema/60 text-pretty">{o.body}</p>
+              <Reveal as="li" key={o.title} delay={i * 100} className="group relative overflow-hidden rounded-sm border border-accent/15 bg-white/[0.03] p-8 transition-colors duration-500 hover:border-accent/40 md:p-10">
+                <span className="font-display text-5xl font-extralight text-accent/60 transition-colors duration-500 group-hover:text-accent">0{i + 1}</span>
+                <h3 className="mt-8 font-display text-2xl text-ivory font-bold tracking-tight">{o.title}</h3>
+                <p className="mt-3 leading-relaxed text-ivory/60 text-pretty break-words">{o.body}</p>
               </Reveal>
             ))}
           </ol>
@@ -89,13 +89,13 @@ export default async function DivisionPage({ params }: Props) {
               <Eyebrow>{item.tagline}</Eyebrow>
             </Reveal>
             <Reveal delay={80}>
-              <h2 className="mt-5 font-display text-4xl leading-tight text-navy-900 md:text-5xl font-bold tracking-tight">{d.strengthsTitle}</h2>
+              <h2 className="mt-5 font-display text-4xl leading-tight text-coal-900 md:text-5xl font-bold tracking-tight">{d.strengthsTitle}</h2>
             </Reveal>
           </div>
           <dl className="grid gap-10 sm:grid-cols-3 lg:col-span-8">
             {item.strengths.map((s, i) => (
-              <Reveal key={s.title} delay={i * 100} className="border-t border-navy-900/20 pt-6">
-                <dt className="font-display text-xl text-navy-900 font-bold tracking-tight">{s.title}</dt>
+              <Reveal key={s.title} delay={i * 100} className="border-t border-coal-900/20 pt-6">
+                <dt className="font-display text-xl text-coal-900 font-bold tracking-tight">{s.title}</dt>
                 <dd className="mt-3 text-sm leading-relaxed text-ink/65">{s.body}</dd>
               </Reveal>
             ))}
@@ -107,11 +107,11 @@ export default async function DivisionPage({ params }: Props) {
       <section className="bg-ivory">
         <Link href={href(locale, divisionPath(nextSlug))} className="group container-x flex items-center justify-between gap-6 py-16 md:py-20">
           <div>
-            <p className="eyebrow text-gold-dark">{t.common.next}</p>
-            <p className="mt-3 font-display text-3xl text-navy-900 transition-colors group-hover:text-gold-dark md:text-5xl font-bold tracking-tight">{d.items[nextSlug].name}</p>
+            <p className="eyebrow text-accent-dark">{t.common.next}</p>
+            <p className="mt-3 font-display text-3xl text-coal-900 transition-colors group-hover:text-accent-dark md:text-5xl font-bold tracking-tight">{d.items[nextSlug].name}</p>
           </div>
-          <span className="flex h-16 w-16 shrink-0 items-center justify-center rounded-full border border-navy-900/20 transition-all duration-500 group-hover:border-gold group-hover:bg-gold md:h-20 md:w-20">
-            <ArrowRight className="h-6 w-6 text-navy-900" />
+          <span className="flex h-16 w-16 shrink-0 items-center justify-center rounded-full border border-coal-900/20 transition-all duration-500 group-hover:border-accent group-hover:bg-accent md:h-20 md:w-20">
+            <ArrowRight className="h-6 w-6 text-coal-900" />
           </span>
         </Link>
       </section>

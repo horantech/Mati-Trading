@@ -50,28 +50,28 @@ async function resolve(key: string): Promise<Resolved | null> {
   return null;
 }
 
-type Tone = "navy" | "espresso" | "sand" | "forest";
+type Tone = "coal" | "espresso" | "sand" | "forest";
 
 const toneStyles: Record<Tone, { bg: string; line: string; label: string }> = {
-  navy: {
-    bg: "radial-gradient(120% 90% at 20% 10%, #284166 0%, #14243d 45%, #0c1626 100%)",
-    line: "rgba(191,153,90,0.22)",
-    label: "text-gold/70",
+  coal: {
+    bg: "radial-gradient(120% 90% at 20% 10%, #2a2a2d 0%, #141415 45%, #0b0b0c 100%)",
+    line: "rgba(253,203,56,0.2)",
+    label: "text-accent/70",
   },
   espresso: {
     bg: "radial-gradient(120% 90% at 25% 15%, #7a4b2e 0%, #3a1f0e 45%, #241206 100%)",
     line: "rgba(228,185,124,0.22)",
-    label: "text-gold-light/70",
+    label: "text-accent-light/70",
   },
   sand: {
-    bg: "radial-gradient(120% 90% at 20% 10%, #f7f2e9 0%, #ede3d1 55%, #d9c9aa 100%)",
-    line: "rgba(156,122,64,0.28)",
-    label: "text-gold-dark/80",
+    bg: "radial-gradient(120% 90% at 20% 10%, #f6f4ee 0%, #ece8dd 55%, #d8d2c2 100%)",
+    line: "rgba(127,92,0,0.25)",
+    label: "text-accent-dark/80",
   },
   forest: {
     bg: "radial-gradient(120% 90% at 20% 10%, #2f6a53 0%, #1e4d3b 50%, #12301f 100%)",
     line: "rgba(228,185,124,0.2)",
-    label: "text-gold-light/70",
+    label: "text-accent-light/70",
   },
 };
 
@@ -99,7 +99,7 @@ export async function Photo({
   name,
   className = "",
   imgClassName = "",
-  tone = "navy",
+  tone = "coal",
   priority = false,
   alt,
   sizes = "100vw",

@@ -3,7 +3,7 @@
  * Anything marked TO CONFIRM is placeholder content.
  */
 export const site = {
-  name: "Mati Trading PLC",
+  name: "DMIT Investment & Trade PLC",
   // TO CONFIRM: final production domain
   url: "https://matitrading.com",
   // Contact form submissions are delivered here (via FormSubmit.co) and copied to formCc.

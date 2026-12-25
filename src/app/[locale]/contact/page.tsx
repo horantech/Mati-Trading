@@ -41,27 +41,27 @@ export default async function Contact({ params }: Props) {
       <section className="bg-ivory py-20 md:py-32">
         <div className="container-x grid gap-16 lg:grid-cols-12 lg:gap-20">
           <Reveal className="lg:col-span-7">
-            <h2 className="font-display text-3xl text-navy-900 md:text-4xl font-bold tracking-tight">{c.form.title}</h2>
-            <div className="hairline mt-6 mb-10 w-24 opacity-70" style={{ background: "var(--color-gold)" }} />
+            <h2 className="font-display text-3xl text-coal-900 md:text-4xl font-bold tracking-tight">{c.form.title}</h2>
+            <div className="hairline mt-6 mb-10 w-24 opacity-70" style={{ background: "var(--color-accent)" }} />
             <ContactForm t={c.form} divisions={divisions} endpointEmail={site.formEmail} ccEmail={site.formCc} />
           </Reveal>
 
           <Reveal delay={150} className="lg:col-span-4 lg:col-start-9">
-            <div className="grain relative overflow-hidden rounded-sm bg-navy-900 p-8 text-crema md:p-10">
-              <h2 className="eyebrow text-gold-light">{c.details.title}</h2>
+            <div className="grain relative overflow-hidden rounded-sm bg-coal-900 p-8 text-ivory md:p-10">
+              <h2 className="eyebrow text-accent-light">{c.details.title}</h2>
               <ul className="mt-8 space-y-7">
                 {details.map(({ icon: Icon, label, lines }) => (
                   <li key={label} className="flex gap-4">
-                    <Icon className="mt-0.5 h-5 w-5 shrink-0 text-gold" />
+                    <Icon className="mt-0.5 h-5 w-5 shrink-0 text-accent" />
                     <div className="min-w-0">
-                      <p className="text-[11px] tracking-[0.18em] text-crema/50 uppercase">{label}</p>
+                      <p className="text-[11px] tracking-[0.18em] text-ivory/50 uppercase">{label}</p>
                       {lines.map(({ text, href }) =>
                         href ? (
-                          <a key={text} href={href} className="mt-1 block break-words text-crema transition-colors hover:text-gold-light">
+                          <a key={text} href={href} className="mt-1 block break-words text-ivory transition-colors hover:text-accent-light">
                             {text}
                           </a>
                         ) : (
-                          <p key={text} className="mt-1 text-crema">
+                          <p key={text} className="mt-1 text-ivory">
                             {text}
                           </p>
                         ),
@@ -71,7 +71,7 @@ export default async function Contact({ params }: Props) {
                 ))}
               </ul>
             </div>
-            <div className="mt-4 overflow-hidden rounded-sm border border-navy-900/10">
+            <div className="mt-4 overflow-hidden rounded-sm border border-coal-900/10">
               <iframe
                 title={site.contact.mapQuery}
                 src={`https://maps.google.com/maps?q=${encodeURIComponent(site.contact.mapQuery)}&z=12&output=embed`}

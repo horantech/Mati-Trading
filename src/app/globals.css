@@ -1,29 +1,36 @@
 @import "tailwindcss";
 
 /* ───────────────────────── Brand tokens ─────────────────────────
-   Corporate: Sibu corporate system (Deep Navy + Heritage Gold).
-   Coffee:    Mati Coffee "Highland Bean" palette (Espresso + Crema). */
+   Corporate: DMIT Investment & Trade "Step" identity (Black + Yellow, Unbounded).
+   Coffee:    Mati Coffee "Highland Bean" palette (Espresso + Crema), kept for the coffee brand. */
 @theme {
-  --color-navy-950: #0c1626; /* Midnight */
-  --color-navy-900: #14243d; /* Deep Navy — primary */
-  --color-navy-800: #1c3150;
-  --color-navy-700: #284166;
-  --color-steel: #8a97a8; /* Steel Grey — support */
+  --color-coal-950: #0b0b0c; /* Black — lead colour */
+  --color-coal-900: #141415;
+  --color-coal-800: #1e1e20;
+  --color-coal-700: #2a2a2d;
+  --color-steel: #8c8b88; /* neutral grey — support */
 
-  --color-gold: #bf995a; /* Heritage Gold — accent */
-  --color-gold-light: #e4b97c; /* Golden Crema */
-  --color-gold-dark: #9c7a40;
+  --color-accent: #fdcb38; /* Yellow — lead colour */
+  --color-accent-light: #ffe48f; /* Tint */
+  --color-accent-dark: #7f5c00; /* yellow-accent text on light backgrounds (5:1 on Soft and Sand) */
 
-  --color-sand: #ede3d1; /* Sand */
-  --color-ivory: #f7f2e9; /* page background */
-  --color-stone: #eceee8;
+  --color-sand: #ece8dd;
+  --color-ivory: #f6f4ee; /* Soft — page background */
+  --color-stone: #eeece6;
 
   --color-espresso: #241206; /* Espresso Night */
   --color-umber: #7a4b2e; /* Roasted Umber */
   --color-coffee-gold: #d08a36; /* Coffee Gold */
   --color-crema: #f9ecd8; /* Highland Cream */
   --color-forest: #1e4d3b; /* Forest Green — origin */
-  --color-ink: #1b1d22;
+  --color-ink: #161618;
+
+  /* Unbounded is much wider than a regular sans, so the heading sizes run about 10% under Tailwind's defaults. */
+  --text-2xl: 1.375rem;
+  --text-3xl: 1.6875rem;
+  --text-4xl: 2rem;
+  --text-5xl: 2.625rem;
+  --text-6xl: 3.25rem;
 
   --font-display: var(--font-display-stack);
   --font-sans: var(--font-sans-stack);
@@ -32,14 +39,14 @@
 }
 
 :root {
-  --font-display-stack: var(--font-montserrat), system-ui, sans-serif;
+  --font-display-stack: var(--font-unbounded), var(--font-montserrat), system-ui, sans-serif;
   --font-sans-stack: var(--font-montserrat), system-ui, sans-serif;
   color-scheme: light;
 }
 
 /* Amharic uses Ethiopic (Ge'ez) script — swap to Noto Ethiopic, keep Latin fallbacks. */
 html[lang="am"] {
-  --font-display-stack: var(--font-ethiopic-sans), var(--font-montserrat), system-ui, sans-serif;
+  --font-display-stack: var(--font-ethiopic-sans), var(--font-unbounded), var(--font-montserrat), system-ui, sans-serif;
   --font-sans-stack: var(--font-ethiopic-sans), var(--font-montserrat), system-ui, sans-serif;
 }
 
@@ -56,9 +63,19 @@ body {
   text-rendering: optimizeLegibility;
 }
 
+/* Safety net for long words (Afaan Oromo especially) in the wide display face on narrow screens. */
+h1,
+h2,
+h3,
+h4,
+dt,
+dd {
+  overflow-wrap: break-word;
+}
+
 ::selection {
-  background: var(--color-gold);
-  color: var(--color-navy-950);
+  background: var(--color-accent);
+  color: var(--color-coal-950);
 }
 
 /* ───────────────────────── Utilities ───────────────────────── */
@@ -76,10 +93,10 @@ body {
 }
 
 @utility eyebrow {
-  font-family: var(--font-sans);
-  font-size: 0.72rem;
+  font-family: var(--font-display);
+  font-size: 0.68rem;
   font-weight: 600;
-  letter-spacing: 0.28em;
+  letter-spacing: 0.18em;
   text-transform: uppercase;
 }
 
@@ -123,7 +140,7 @@ html[lang="am"] .text-xs {
 /* Gold hairline */
 .hairline {
   height: 1px;
-  background: linear-gradient(90deg, transparent, var(--color-gold) 20%, var(--color-gold) 80%, transparent);
+  background: linear-gradient(90deg, transparent, var(--color-accent) 20%, var(--color-accent) 80%, transparent);
 }
 
 /* ───────────────────────── Motion ───────────────────────── */

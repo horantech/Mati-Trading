@@ -5,10 +5,10 @@
  */
 const en = {
   meta: {
-    siteName: "Mati Trading PLC",
-    title: "Mati Trading PLC — Trusted trade, built in Ethiopia",
+    siteName: "DMIT Investment & Trade PLC",
+    title: "DMIT Investment & Trade PLC — Trusted trade, built in Ethiopia",
     description:
-      "Mati Trading PLC is a diversified Ethiopian trading company working in coffee export, mineral development and export, animal health and electrical equipment import, agro-industry, construction and real estate, and consultancy.",
+      "DMIT Investment & Trade PLC is a diversified Ethiopian trading company working in coffee export, mineral development and export, animal health and electrical equipment import, agro-industry, construction and real estate, and consultancy.",
   },
 
   nav: {
@@ -39,16 +39,16 @@ const en = {
       eyebrow: "Oromia · Ethiopia · Global markets",
       title: "Trusted trade.",
       titleAccent: "Built in Ethiopia.",
-      lead: "Mati Trading PLC is a diversified Ethiopian company. We export coffee and minerals, import essential equipment and supplies, and invest in agro-industry, construction and advisory services.",
+      lead: "DMIT Investment & Trade PLC is a diversified Ethiopian company. We export coffee and minerals, import essential equipment and supplies, and invest in agro-industry, construction and advisory services.",
       ctaPrimary: "Explore our business lines",
       ctaSecondary: "Partner with us",
       scroll: "Scroll",
     },
     intro: {
-      eyebrow: "About Mati Trading",
+      eyebrow: "About DMIT",
       title: "One company. Seven business lines. One standard of trust.",
       body: [
-        "Mati Trading PLC brings together export, import, production and investment under one name. Each business line is led by a specialist team and backed by the resources, compliance and relationships of the whole company.",
+        "DMIT Investment & Trade PLC brings together export, import, production and investment under one name. Each business line is led by a specialist team and backed by the resources, compliance and relationships of the whole company.",
         "We connect Ethiopian producers with international buyers, supply Ethiopian industries with reliable equipment, and invest in sectors that create lasting value at home.",
       ],
       pillars: [
@@ -106,9 +106,9 @@ const en = {
   },
 
   about: {
-    meta: { title: "About us", description: "Mati Trading PLC is a diversified Ethiopian trading company built on integrity, quality and long-term partnership." },
+    meta: { title: "About us", description: "DMIT Investment & Trade PLC is a diversified Ethiopian trading company built on integrity, quality and long-term partnership." },
     hero: {
-      eyebrow: "About Mati Trading",
+      eyebrow: "About DMIT",
       title: "A diversified Ethiopian trading company.",
       lead: "We work across seven business lines, from export and import to production, property and advisory, with one standard of trust in all of them.",
     },
@@ -116,7 +116,7 @@ const en = {
       eyebrow: "Who we are",
       title: "Built on trade. Growing with Ethiopia.",
       body: [
-        "Mati Trading PLC is an Ethiopian company headquartered in Sheger City, Oromia. We trade, produce and invest in sectors that matter to Ethiopia's economy.",
+        "DMIT Investment & Trade PLC is an Ethiopian company headquartered in Sheger City, Oromia. We trade, produce and invest in sectors that matter to Ethiopia's economy.",
         "Our business started with export trade. Over time, the relationships we built with producers, buyers, suppliers and authorities let us grow into new sectors: mineral export, veterinary and electrical imports, dairy and poultry farming, construction and real estate, and consultancy.",
         "What links these businesses is a way of working. We are careful with quality, open in our dealings and committed to partners for the long term.",
       ],
@@ -152,7 +152,7 @@ const en = {
     },
     leadership: {
       eyebrow: "Leadership",
-      title: "The people behind Mati.",
+      title: "The people behind DMIT.",
       lead: "An experienced management team with deep roots in Ethiopian trade. [Leadership profiles to be confirmed.]",
       members: [
         { name: "[Name to confirm]", role: "Founder & Chairman" },
@@ -325,7 +325,7 @@ const en = {
     award: {
       eyebrow: "Recognition",
       title: "Cup of Excellence, Ethiopia 2020",
-      body: "In 2020, the family behind Mati received a national Cup of Excellence award, one of the highest honours in specialty coffee.",
+      body: "In 2020, the family behind Mati Coffee received a national Cup of Excellence award, one of the highest honours in specialty coffee.",
     },
     offer: {
       eyebrow: "For buyers",
@@ -344,7 +344,7 @@ const en = {
   },
 
   contact: {
-    meta: { title: "Contact", description: "Get in touch with Mati Trading PLC about coffee, minerals, supplies, projects or partnerships." },
+    meta: { title: "Contact", description: "Get in touch with DMIT Investment & Trade PLC about coffee, minerals, supplies, projects or partnerships." },
     hero: {
       eyebrow: "Contact",
       title: "Let's talk.",

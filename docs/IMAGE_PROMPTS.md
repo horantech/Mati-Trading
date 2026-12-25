@@ -1,4 +1,4 @@
-# Mati Trading — AI image prompts
+# DMIT Investment & Trade — AI image prompts
 
 These are prompts for all 31 image slots on the website. They work in Midjourney v7, Flux, Imagen, GPT-image or Firefly.
 
@@ -11,7 +11,7 @@ These are prompts for all 31 image slots on the website. They work in Midjourney
 
 ## Shared style (add to every prompt)
 
-> editorial corporate photography, shot on a full-frame camera with a 35mm lens, natural golden-hour light, refined palette of deep navy, warm stone and soft gold accents, gentle film grain, shallow depth of field, authentic modern Ethiopia and Ethiopian professionals, confident and premium, no text, no logos, no watermark, photorealistic
+> editorial corporate photography, shot on a full-frame camera with a 35mm lens, natural golden-hour light, refined palette of deep charcoal, warm stone and soft sunlit yellow accents, gentle film grain, shallow depth of field, authentic modern Ethiopia and Ethiopian professionals, confident and premium, no text, no logos, no watermark, photorealistic
 
 - **Midjourney:** add `--style raw --v 7 --ar <ratio>` to the end of each prompt, using the slot's ratio.
 - **Avoid:** cartoonish or over-saturated looks, people smiling straight at the camera, poverty imagery, visible brand logos, distorted hands, garbled text.

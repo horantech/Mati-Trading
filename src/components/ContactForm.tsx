@@ -67,19 +67,19 @@ export function ContactForm({
   }
 
   const field =
-    "peer w-full rounded-none border-0 border-b border-navy-900/20 bg-transparent px-0 pt-6 pb-3 text-base text-navy-900 placeholder-transparent transition-colors focus:border-gold-dark focus:ring-0 focus:outline-none";
+    "peer w-full rounded-none border-0 border-b border-coal-900/20 bg-transparent px-0 pt-6 pb-3 text-base text-coal-900 placeholder-transparent transition-colors focus:border-accent-dark focus:ring-0 focus:outline-none";
   const label =
-    "pointer-events-none absolute top-1 left-0 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase transition-all peer-placeholder-shown:top-6 peer-placeholder-shown:text-sm peer-placeholder-shown:font-normal peer-placeholder-shown:tracking-normal peer-placeholder-shown:normal-case peer-focus:top-1 peer-focus:text-[11px] peer-focus:font-semibold peer-focus:tracking-[0.18em] peer-focus:text-gold-dark peer-focus:uppercase";
+    "pointer-events-none absolute top-1 left-0 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase transition-all peer-placeholder-shown:top-6 peer-placeholder-shown:text-sm peer-placeholder-shown:font-normal peer-placeholder-shown:tracking-normal peer-placeholder-shown:normal-case peer-focus:top-1 peer-focus:text-[11px] peer-focus:font-semibold peer-focus:tracking-[0.18em] peer-focus:text-accent-dark peer-focus:uppercase";
 
   if (status === "success") {
     return (
       <div role="status" className="flex min-h-[28rem] flex-col items-start justify-center">
-        <span className="flex h-14 w-14 items-center justify-center rounded-full bg-gold text-navy-950">
+        <span className="flex h-14 w-14 items-center justify-center rounded-full bg-accent text-coal-950">
           <svg viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden>
             <path d="m5 12 5 5 9-10" />
           </svg>
         </span>
-        <p className="mt-8 max-w-md font-display text-3xl leading-snug text-navy-900 font-bold tracking-tight">{t.success}</p>
+        <p className="mt-8 max-w-md font-display text-3xl leading-snug text-coal-900 font-bold tracking-tight">{t.success}</p>
       </div>
     );
   }
@@ -89,7 +89,7 @@ export function ContactForm({
       <input id={`f-${name}`} name={name} type={type} required={required} autoComplete={autoComplete} placeholder={labelText} className={field} />
       <label htmlFor={`f-${name}`} className={label}>
         {labelText}
-        {required && <span className="text-gold-dark"> *</span>}
+        {required && <span className="text-accent-dark"> *</span>}
       </label>
     </div>
   );
@@ -112,7 +112,7 @@ export function ContactForm({
           name="division"
           value={division}
           onChange={(e) => setDivision(e.target.value)}
-          className="w-full appearance-none rounded-none border-0 border-b border-navy-900/20 bg-transparent bg-[url('data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%239c7a40%22 stroke-width=%221.6%22><path d=%22m6 9 6 6 6-6%22/></svg>')] bg-[length:18px] bg-[right_center] bg-no-repeat px-0 pt-6 pb-3 text-base text-navy-900 focus:border-gold-dark focus:ring-0 focus:outline-none"
+          className="w-full appearance-none rounded-none border-0 border-b border-coal-900/20 bg-transparent bg-[url('data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%239c7a40%22 stroke-width=%221.6%22><path d=%22m6 9 6 6 6-6%22/></svg>')] bg-[length:18px] bg-[right_center] bg-no-repeat px-0 pt-6 pb-3 text-base text-coal-900 focus:border-accent-dark focus:ring-0 focus:outline-none"
         >
           <option value="">{t.general}</option>
           {divisions.map((d) => (
@@ -127,7 +127,7 @@ export function ContactForm({
         <textarea id="f-message" name="message" required rows={5} placeholder={t.messagePlaceholder} className={`${field} resize-none`} />
         <label htmlFor="f-message" className={label}>
           {t.message}
-          <span className="text-gold-dark"> *</span>
+          <span className="text-accent-dark"> *</span>
         </label>
       </div>
 
@@ -136,7 +136,7 @@ export function ContactForm({
         <button
           type="submit"
           disabled={status === "sending"}
-          className="group inline-flex items-center justify-center gap-3 rounded-full bg-navy-900 px-8 py-4 text-sm font-semibold tracking-wide text-crema transition-all hover:bg-gold hover:text-navy-950 disabled:cursor-wait disabled:opacity-60"
+          className="group inline-flex items-center justify-center gap-3 rounded-full bg-coal-900 px-8 py-4 text-sm font-semibold tracking-wide text-ivory transition-all hover:bg-accent hover:text-coal-950 disabled:cursor-wait disabled:opacity-60"
         >
           {status === "sending" ? t.sending : t.submit}
           <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />

@@ -8,6 +8,7 @@ import { ArrowRight, Globe } from "./Icons";
 import { href, localeNames, locales, type Locale } from "@/lib/i18n";
 import type { Dict } from "@/lib/dictionaries";
 import { divisionPath, divisionSlugs } from "@/content/divisions";
+import { site } from "@/lib/site";
 
 type Props = {
   locale: Locale;
@@ -50,13 +51,13 @@ function LanguageSwitcher({ locale, pathname, label, onDark = true }: { locale: 
         aria-expanded={open}
         aria-haspopup="listbox"
         aria-label={label}
-        className={`flex items-center gap-1.5 rounded-full px-3 py-2 text-xs font-semibold tracking-wider transition-colors ${onDark ? "text-crema/85 hover:text-gold-light" : "text-navy-900 hover:text-gold-dark"}`}
+        className={`flex items-center gap-1.5 rounded-full px-3 py-2 text-xs font-semibold tracking-wider transition-colors ${onDark ? "text-ivory/85 hover:text-accent-light" : "text-coal-900 hover:text-accent-dark"}`}
       >
         <Globe className="h-4 w-4" />
         {localeNames[locale].short}
       </button>
       {open && (
-        <ul role="listbox" className="absolute right-0 mt-2 w-44 overflow-hidden rounded-xl border border-gold/20 bg-navy-950/95 py-1.5 shadow-2xl backdrop-blur-xl">
+        <ul role="listbox" className="absolute right-0 mt-2 w-44 overflow-hidden rounded-xl border border-accent/20 bg-coal-950/95 py-1.5 shadow-2xl backdrop-blur-xl">
           {locales.map((l) => (
             <li key={l} role="option" aria-selected={l === locale}>
               <Link
@@ -64,7 +65,7 @@ function LanguageSwitcher({ locale, pathname, label, onDark = true }: { locale: 
                 lang={l}
                 hrefLang={l}
                 onClick={() => setOpen(false)}
-                className={`flex items-center justify-between px-4 py-2.5 text-sm transition-colors hover:bg-white/5 ${l === locale ? "text-gold-light" : "text-crema/80"}`}
+                className={`flex items-center justify-between px-4 py-2.5 text-sm transition-colors hover:bg-white/5 ${l === locale ? "text-accent-light" : "text-ivory/80"}`}
               >
                 {localeNames[l].long}
                 <span className="text-[10px] tracking-widest text-steel">{localeNames[l].short}</span>
@@ -112,15 +113,15 @@ export function Header({ locale, nav, divisionNames, allDivisions }: Props) {
     <>
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-[background-color,backdrop-filter,border-color,padding] duration-500 ${
-        scrolled || menuOpen ? "border-b border-gold/15 bg-navy-950/85 py-3 backdrop-blur-xl" : "border-b border-transparent py-5"
+        scrolled || menuOpen ? "border-b border-accent/15 bg-coal-950/85 py-3 backdrop-blur-xl" : "border-b border-transparent py-5"
       }`}
     >
-      <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-gold focus:px-4 focus:py-2 focus:text-navy-950">
+      <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-accent focus:px-4 focus:py-2 focus:text-coal-950">
         {nav.skip}
       </a>
       <div className="container-x flex items-center justify-between gap-6">
-        <Link href={href(locale)} aria-label={`Mati Trading PLC — ${nav.home}`} className="shrink-0">
-          <Logo variant="light" compact={scrolled} />
+        <Link href={href(locale)} aria-label={`${site.name} — ${nav.home}`} className="shrink-0">
+          <Logo variant="light" className={`transition-[height] duration-500 ${scrolled ? "h-10" : "h-11 md:h-13"}`} />
         </Link>
 
         <nav className="hidden items-center gap-1 lg:flex" aria-label="Main">
@@ -131,12 +132,12 @@ export function Header({ locale, nav, divisionNames, allDivisions }: Props) {
                   href={href(locale, l.path)}
                   aria-expanded={dropOpen}
                   onFocus={() => setDropOpen(true)}
-                  className={`relative px-4 py-2 text-[0.82rem] font-medium tracking-wide transition-colors ${isActive(l.path) ? "text-gold-light" : "text-crema/85 hover:text-gold-light"}`}
+                  className={`relative px-4 py-2 text-[0.82rem] font-medium tracking-wide transition-colors ${isActive(l.path) ? "text-accent-light" : "text-ivory/85 hover:text-accent-light"}`}
                 >
                   {l.label}
                 </Link>
                 <div className={`absolute left-1/2 top-full w-[34rem] -translate-x-1/2 pt-3 transition-all duration-300 ${dropOpen ? "visible translate-y-0 opacity-100" : "invisible -translate-y-1 opacity-0"}`}>
-                  <div className="grid grid-cols-2 gap-1 rounded-2xl border border-gold/15 bg-navy-950/95 p-3 shadow-2xl backdrop-blur-xl">
+                  <div className="grid grid-cols-2 gap-1 rounded-2xl border border-accent/15 bg-coal-950/95 p-3 shadow-2xl backdrop-blur-xl">
                     {divisionSlugs.map((slug, i) => (
                       <Link
                         key={slug}
@@ -146,11 +147,11 @@ export function Header({ locale, nav, divisionNames, allDivisions }: Props) {
                         }}
                         className="group flex items-baseline gap-3 rounded-xl px-3 py-3 transition-colors hover:bg-white/5"
                       >
-                        <span className="font-[family-name:var(--font-montserrat)] text-[10px] tracking-widest text-gold/70">{String(i + 1).padStart(2, "0")}</span>
-                        <span className="text-sm text-crema/90 group-hover:text-gold-light">{divisionNames[slug]}</span>
+                        <span className="font-display text-[10px] tracking-widest text-accent/70">{String(i + 1).padStart(2, "0")}</span>
+                        <span className="text-sm text-ivory/90 group-hover:text-accent-light">{divisionNames[slug]}</span>
                       </Link>
                     ))}
-                    <Link href={href(locale, "/divisions")} className="col-span-2 mt-1 flex items-center justify-between rounded-xl border-t border-white/5 px-3 pt-3 pb-1 text-xs font-semibold tracking-wider text-gold uppercase hover:text-gold-light">
+                    <Link href={href(locale, "/divisions")} className="col-span-2 mt-1 flex items-center justify-between rounded-xl border-t border-white/5 px-3 pt-3 pb-1 text-xs font-semibold tracking-wider text-accent uppercase hover:text-accent-light">
                       {allDivisions}
                       <ArrowRight />
                     </Link>
@@ -161,7 +162,7 @@ export function Header({ locale, nav, divisionNames, allDivisions }: Props) {
               <Link
                 key={l.path}
                 href={href(locale, l.path)}
-                className={`px-4 py-2 text-[0.82rem] font-medium tracking-wide transition-colors ${isActive(l.path) ? "text-gold-light" : "text-crema/85 hover:text-gold-light"}`}
+                className={`px-4 py-2 text-[0.82rem] font-medium tracking-wide transition-colors ${isActive(l.path) ? "text-accent-light" : "text-ivory/85 hover:text-accent-light"}`}
               >
                 {l.label}
               </Link>
@@ -173,7 +174,7 @@ export function Header({ locale, nav, divisionNames, allDivisions }: Props) {
           <LanguageSwitcher locale={locale} pathname={pathname} label={nav.language} />
           <Link
             href={href(locale, "/contact")}
-            className="hidden items-center gap-2 rounded-full border border-gold/60 px-5 py-2.5 text-xs font-semibold tracking-wider text-gold-light transition-all hover:bg-gold hover:text-navy-950 md:inline-flex"
+            className="hidden items-center gap-2 rounded-full border border-accent/60 px-5 py-2.5 text-xs font-semibold tracking-wider text-accent-light transition-all hover:bg-accent hover:text-coal-950 md:inline-flex"
           >
             {nav.cta}
           </Link>
@@ -185,8 +186,8 @@ export function Header({ locale, nav, divisionNames, allDivisions }: Props) {
             aria-controls="mobile-menu"
             aria-label={menuOpen ? nav.close : nav.menu}
           >
-            <span className={`absolute left-2 right-2 h-px bg-crema transition-all duration-300 ${menuOpen ? "top-1/2 rotate-45" : "top-[15px]"}`} />
-            <span className={`absolute left-2 right-2 h-px bg-crema transition-all duration-300 ${menuOpen ? "top-1/2 -rotate-45" : "top-[24px]"}`} />
+            <span className={`absolute left-2 right-2 h-px bg-ivory transition-all duration-300 ${menuOpen ? "top-1/2 rotate-45" : "top-[15px]"}`} />
+            <span className={`absolute left-2 right-2 h-px bg-ivory transition-all duration-300 ${menuOpen ? "top-1/2 -rotate-45" : "top-[24px]"}`} />
           </button>
         </div>
       </div>
@@ -195,28 +196,28 @@ export function Header({ locale, nav, divisionNames, allDivisions }: Props) {
       {/* Mobile menu */}
     <div
       id="mobile-menu"
-      className={`fixed inset-0 z-40 overflow-y-auto bg-navy-950 pt-20 transition-[opacity,visibility] duration-500 lg:hidden ${menuOpen ? "visible opacity-100" : "invisible opacity-0"}`}
+      className={`fixed inset-0 z-40 overflow-y-auto bg-coal-950 pt-20 transition-[opacity,visibility] duration-500 lg:hidden ${menuOpen ? "visible opacity-100" : "invisible opacity-0"}`}
     >
       <nav className="container-x flex flex-col py-8" aria-label="Mobile">
         {[{ label: nav.home, path: "/" }, ...links].map((l, i) => (
           <Link
             key={l.path}
             href={href(locale, l.path)}
-            className="flex items-baseline gap-4 border-b border-white/8 py-5 font-display text-3xl text-crema font-bold tracking-tight"
+            className="flex items-baseline gap-4 border-b border-white/8 py-5 font-display text-3xl text-ivory font-bold tracking-tight"
             style={{ transitionDelay: `${i * 40}ms` }}
           >
-            <span className="font-sans text-[10px] tracking-widest text-gold/70">{String(i + 1).padStart(2, "0")}</span>
+            <span className="font-sans text-[10px] tracking-widest text-accent/70">{String(i + 1).padStart(2, "0")}</span>
             {l.label}
           </Link>
         ))}
         <div className="mt-8 grid gap-1">
           {divisionSlugs.map((slug) => (
-            <Link key={slug} href={href(locale, divisionPath(slug))} className="py-2 text-sm text-crema/70 hover:text-gold-light">
+            <Link key={slug} href={href(locale, divisionPath(slug))} className="py-2 text-sm text-ivory/70 hover:text-accent-light">
               {divisionNames[slug]}
             </Link>
           ))}
         </div>
-        <Link href={href(locale, "/contact")} className="mt-10 inline-flex items-center justify-center gap-2 rounded-full bg-gold px-6 py-4 text-sm font-semibold text-navy-950">
+        <Link href={href(locale, "/contact")} className="mt-10 inline-flex items-center justify-center gap-2 rounded-full bg-accent px-6 py-4 text-sm font-semibold text-coal-950">
           {nav.cta} <ArrowRight />
         </Link>
       </nav>

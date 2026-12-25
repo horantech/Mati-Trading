@@ -7,15 +7,15 @@
  */
 export const images = {
   "home-hero": { alt: "Addis Ababa's modern business district at golden hour", ratio: "16:9" },
-  "home-intro": { alt: "Mati Trading managers reviewing shipment documents in a modern warehouse", ratio: "4:5" },
+  "home-intro": { alt: "DMIT managers reviewing shipment documents in a modern warehouse", ratio: "4:5" },
   "home-export": { alt: "Export containers being loaded onto a cargo ship", ratio: "16:9" },
   "home-import": { alt: "Imported equipment being received and checked in a warehouse", ratio: "16:9" },
   "home-reach": { alt: "Shipping containers being loaded at a port at dusk", ratio: "16:9" },
   "home-cta": { alt: "Business partners shaking hands in a modern meeting room", ratio: "16:9" },
 
   "about-hero": { alt: "A modern office building in Addis Ababa", ratio: "16:9" },
-  "about-story": { alt: "The Mati Trading management team in their office", ratio: "4:5" },
-  "about-team": { alt: "The Mati team in their modern office", ratio: "21:9" },
+  "about-story": { alt: "The DMIT management team in their office", ratio: "4:5" },
+  "about-team": { alt: "The DMIT team in their modern office", ratio: "21:9" },
 
   "division-coffee": { alt: "Green coffee beans being sorted by hand in a warehouse", ratio: "16:9" },
   "division-minerals": { alt: "Mineral ore samples in an industrial setting", ratio: "16:9" },
