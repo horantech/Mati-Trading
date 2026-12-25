@@ -203,7 +203,7 @@ export function Header({ locale, nav, divisionNames, allDivisions }: Props) {
           <Link
             key={l.path}
             href={href(locale, l.path)}
-            className="flex items-baseline gap-4 border-b border-white/8 py-5 font-display text-3xl text-ivory font-bold tracking-tight"
+            className="flex items-baseline gap-4 border-b border-white/8 py-5 font-display text-3xl text-ivory font-semibold tracking-tight"
             style={{ transitionDelay: `${i * 40}ms` }}
           >
             <span className="font-sans text-[10px] tracking-widest text-accent/70">{String(i + 1).padStart(2, "0")}</span>

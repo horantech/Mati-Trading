@@ -1,17 +1,17 @@
-import { Inter, Noto_Sans_Ethiopic } from "next/font/google";
+import { Noto_Sans_Ethiopic, Sora } from "next/font/google";
 
 /**
- * Inter for all website text: a sober, highly readable sans for a corporate trading company.
- * (The DMIT brand deck names Unbounded; it was tried on the site and rejected as too playful.
- * The logo keeps its own lettering as vector artwork.) Variable font: one file, every weight.
+ * Sora for all website text: geometric and slightly wide, so it echoes the DMIT logo lettering
+ * while staying calm and serious. SemiBold headlines, Regular body.
+ * (The brand deck names Unbounded; it read as too playful on the site.) Variable font: one file.
  */
-export const inter = Inter({
+export const sora = Sora({
   subsets: ["latin", "latin-ext"],
-  variable: "--font-inter",
+  variable: "--font-sora",
   display: "swap",
 });
 
-/** Amharic (Ge'ez script) — Inter has no Ethiopic glyphs. */
+/** Amharic (Ge'ez script) — Sora has no Ethiopic glyphs. */
 export const ethiopicSans = Noto_Sans_Ethiopic({
   subsets: ["ethiopic"],
   weight: ["300", "400", "500", "600", "700", "800"],
@@ -20,4 +20,4 @@ export const ethiopicSans = Noto_Sans_Ethiopic({
   preload: false,
 });
 
-export const fontVariables = [inter.variable, ethiopicSans.variable].join(" ");
+export const fontVariables = [sora.variable, ethiopicSans.variable].join(" ");

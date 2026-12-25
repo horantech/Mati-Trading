@@ -27,7 +27,7 @@ export function Footer({ locale, t }: { locale: Locale; t: Dict }) {
               <Logo variant="light" className="h-16 md:h-20" />
               <span className="sr-only">{site.name}</span>
             </p>
-            <p className="mt-8 max-w-sm font-display text-2xl leading-snug text-ivory/90 text-balance font-bold tracking-tight">{t.footer.tagline}</p>
+            <p className="mt-8 max-w-sm font-display text-2xl leading-snug text-ivory/90 text-balance font-semibold tracking-tight">{t.footer.tagline}</p>
           </div>
 
           <div className="grid gap-10 sm:grid-cols-3 lg:col-span-8">

@@ -32,16 +32,16 @@
 }
 
 :root {
-  /* Inter for all website text. The logo keeps its own lettering (vector, in Logo.tsx). */
-  --font-display-stack: var(--font-inter), system-ui, sans-serif;
-  --font-sans-stack: var(--font-inter), system-ui, sans-serif;
+  /* Sora for all website text. The logo keeps its own lettering (vector, in Logo.tsx). */
+  --font-display-stack: var(--font-sora), system-ui, sans-serif;
+  --font-sans-stack: var(--font-sora), system-ui, sans-serif;
   color-scheme: light;
 }
 
 /* Amharic uses Ethiopic (Ge'ez) script — swap to Noto Ethiopic, keep Latin fallbacks. */
 html[lang="am"] {
-  --font-display-stack: var(--font-ethiopic-sans), var(--font-inter), system-ui, sans-serif;
-  --font-sans-stack: var(--font-ethiopic-sans), var(--font-inter), system-ui, sans-serif;
+  --font-display-stack: var(--font-ethiopic-sans), var(--font-sora), system-ui, sans-serif;
+  --font-sans-stack: var(--font-ethiopic-sans), var(--font-sora), system-ui, sans-serif;
 }
 
 html {
