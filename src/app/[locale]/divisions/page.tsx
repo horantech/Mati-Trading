@@ -64,10 +64,10 @@ export default async function Divisions({ params }: Props) {
                     <DivisionIcon slug={slug} className="h-8 w-8" />
                   </Reveal>
                   <Reveal delay={80}>
-                    <h2 className="mt-6 font-display text-3xl leading-tight text-coal-900 text-balance md:text-4xl font-bold tracking-tight">{item.name}</h2>
+                    <h2 className="mt-6 font-display text-3xl leading-tight text-coal-900 text-balance md:text-4xl font-extrabold tracking-tight">{item.name}</h2>
                   </Reveal>
                   <Reveal delay={140}>
-                    <p className="mt-3 font-display text-lg text-accent-dark font-bold tracking-tight">{item.tagline}</p>
+                    <p className="mt-3 font-display text-lg text-accent-dark font-extrabold tracking-tight">{item.tagline}</p>
                   </Reveal>
                   <Reveal delay={200}>
                     <p className="mt-5 leading-relaxed text-ink/70 text-pretty">{item.short}</p>

@@ -79,7 +79,7 @@ export function ContactForm({
             <path d="m5 12 5 5 9-10" />
           </svg>
         </span>
-        <p className="mt-8 max-w-md font-display text-3xl leading-snug text-coal-900 font-bold tracking-tight">{t.success}</p>
+        <p className="mt-8 max-w-md font-display text-3xl leading-snug text-coal-900 font-extrabold tracking-tight">{t.success}</p>
       </div>
     );
   }

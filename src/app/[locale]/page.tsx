@@ -38,7 +38,7 @@ export default async function Home({ params }: Props) {
             <span className="h-px w-10 bg-current opacity-70" aria-hidden />
             {h.hero.eyebrow}
           </p>
-          <h1 className="mt-7 max-w-5xl font-display text-[2.4rem] leading-[1.04] tracking-tight text-ivory sm:text-6xl lg:text-[5.4rem] font-bold">
+          <h1 className="mt-7 max-w-5xl font-display text-[2.4rem] leading-[1.04] tracking-tight text-ivory sm:text-6xl lg:text-[5.4rem] font-extrabold">
             <span className="rise block" style={{ "--rise-delay": "120ms" } as React.CSSProperties}>
               {h.hero.title}
             </span>
@@ -93,7 +93,7 @@ export default async function Home({ params }: Props) {
               <Eyebrow>{h.intro.eyebrow}</Eyebrow>
             </Reveal>
             <Reveal delay={80}>
-              <h2 className="mt-6 font-display text-4xl leading-[1.1] tracking-tight text-coal-900 text-balance md:text-[3rem] font-bold">{h.intro.title}</h2>
+              <h2 className="mt-6 font-display text-4xl leading-[1.1] tracking-tight text-coal-900 text-balance md:text-[3rem] font-extrabold">{h.intro.title}</h2>
             </Reveal>
             <div className="mt-8 grid gap-6 md:grid-cols-2">
               {h.intro.body.map((p, i) => (
@@ -119,7 +119,7 @@ export default async function Home({ params }: Props) {
                 className={`border-coal-900/15 py-10 sm:pr-8 ${i > 0 ? "border-t sm:border-t-0" : ""} ${i % 2 === 1 ? "sm:border-l sm:pl-8" : ""} ${i >= 2 ? "sm:border-t lg:border-t-0" : ""} ${i === 2 ? "lg:border-l lg:pl-8" : ""}`}
               >
                 <span className="font-display text-xs font-semibold tracking-[0.2em] text-accent-dark">0{i + 1}</span>
-                <h3 className="mt-3 font-display text-3xl text-coal-900 md:text-4xl font-bold tracking-tight">{p.title}</h3>
+                <h3 className="mt-3 font-display text-3xl text-coal-900 md:text-4xl font-extrabold tracking-tight">{p.title}</h3>
                 <p className="mt-3 text-sm leading-relaxed text-ink/60">{p.body}</p>
               </Reveal>
             ))}
@@ -160,7 +160,7 @@ export default async function Home({ params }: Props) {
                         <DivisionIcon slug={slug} />
                         <span className="text-xs tracking-[0.25em] text-ivory/50">{String(i + 1).padStart(2, "0")}</span>
                       </div>
-                      <h3 className="mt-6 font-display text-2xl leading-tight text-ivory text-balance font-bold tracking-tight">{d.name}</h3>
+                      <h3 className="mt-6 font-display text-2xl leading-tight text-ivory text-balance font-extrabold tracking-tight">{d.name}</h3>
                       <p className="mt-3 text-sm leading-relaxed text-ivory/65 text-pretty">{d.short}</p>
                       <span className="mt-6 inline-flex items-center gap-2 text-xs font-semibold tracking-[0.2em] text-accent-light uppercase">
                         {t.common.explore}
@@ -179,7 +179,7 @@ export default async function Home({ params }: Props) {
               >
                 <Mark stairs="#ffffff" className="h-10 w-auto self-start text-coal-950" />
                 <div>
-                  <h3 className="font-display text-2xl leading-tight text-balance font-bold tracking-tight">{h.divisions.ctaTitle}</h3>
+                  <h3 className="font-display text-2xl leading-tight text-balance font-extrabold tracking-tight">{h.divisions.ctaTitle}</h3>
                   <p className="mt-3 text-sm leading-relaxed text-coal-950/70">{h.divisions.ctaBody}</p>
                   <span className="mt-6 inline-flex items-center gap-2 text-xs font-semibold tracking-[0.2em] uppercase">
                     {t.common.enquire}
@@ -216,7 +216,7 @@ export default async function Home({ params }: Props) {
                           <Link href={href(locale, divisionPath(slug))} className="group flex items-center justify-between gap-4 py-4">
                             <span className="flex items-center gap-4">
                               <DivisionIcon slug={slug} className="h-6 w-6 text-accent-dark" />
-                              <span className="font-display text-xl text-coal-900 transition-colors group-hover:text-accent-dark font-bold tracking-tight">{t.divisions.items[slug].name}</span>
+                              <span className="font-display text-xl text-coal-900 transition-colors group-hover:text-accent-dark font-extrabold tracking-tight">{t.divisions.items[slug].name}</span>
                             </span>
                             <ArrowRight className="h-4 w-4 shrink-0 text-coal-900/40 transition-all group-hover:translate-x-1 group-hover:text-accent-dark" />
                           </Link>
@@ -239,7 +239,7 @@ export default async function Home({ params }: Props) {
             {h.values.items.map((v, i) => (
               <Reveal key={v.title} delay={i * 90} className="border-t border-accent/50 pt-8">
                 <span className="font-display text-xs font-semibold tracking-[0.2em] text-accent-dark">0{i + 1}</span>
-                <h3 className="mt-4 font-display text-2xl text-coal-900 font-bold tracking-tight">{v.title}</h3>
+                <h3 className="mt-4 font-display text-2xl text-coal-900 font-extrabold tracking-tight">{v.title}</h3>
                 <p className="mt-3 leading-relaxed text-ink/65 text-pretty">{v.body}</p>
               </Reveal>
             ))}
@@ -266,7 +266,7 @@ export default async function Home({ params }: Props) {
                   </span>
                   <div className="md:mt-6 md:pr-6">
                     <span className="text-[10px] tracking-[0.25em] text-ivory/45">0{i + 1}</span>
-                    <p className="mt-1 font-display text-xl text-ivory font-bold tracking-tight break-words lg:text-2xl">{node}</p>
+                    <p className="mt-1 font-display text-xl text-ivory font-extrabold tracking-tight break-words lg:text-2xl">{node}</p>
                   </div>
                 </div>
               ))}

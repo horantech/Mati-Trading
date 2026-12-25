@@ -22,15 +22,15 @@ export function Footer({ locale, t }: { locale: Locale; t: Dict }) {
 
       <div className="container-x relative pt-20 pb-10 md:pt-28">
         <div className="grid gap-14 lg:grid-cols-12">
-          <div className="lg:col-span-5">
+          <div className="lg:col-span-4">
             <p lang="en">
               <Logo variant="light" className="h-16 md:h-20" />
               <span className="sr-only">{site.name}</span>
             </p>
-            <p className="mt-8 max-w-sm font-display text-2xl leading-snug text-ivory/90 text-balance font-bold tracking-tight">{t.footer.tagline}</p>
+            <p className="mt-8 max-w-sm font-display text-2xl leading-snug text-ivory/90 text-balance font-extrabold tracking-tight">{t.footer.tagline}</p>
           </div>
 
-          <div className="grid gap-10 sm:grid-cols-3 lg:col-span-7">
+          <div className="grid gap-10 sm:grid-cols-3 lg:col-span-8">
             <div>
               <h2 className="eyebrow text-accent">{t.footer.explore}</h2>
               <ul className="mt-5 space-y-3">

@@ -73,7 +73,7 @@ export default async function DivisionPage({ params }: Props) {
             {item.offerings.map((o, i) => (
               <Reveal as="li" key={o.title} delay={i * 100} className="group relative overflow-hidden rounded-sm border border-accent/15 bg-white/[0.03] p-8 transition-colors duration-500 hover:border-accent/40 md:p-10">
                 <span className="font-display text-5xl font-extralight text-accent/60 transition-colors duration-500 group-hover:text-accent">0{i + 1}</span>
-                <h3 className="mt-8 font-display text-2xl text-ivory font-bold tracking-tight">{o.title}</h3>
+                <h3 className="mt-8 font-display text-2xl text-ivory font-extrabold tracking-tight">{o.title}</h3>
                 <p className="mt-3 leading-relaxed text-ivory/60 text-pretty break-words">{o.body}</p>
               </Reveal>
             ))}
@@ -89,13 +89,13 @@ export default async function DivisionPage({ params }: Props) {
               <Eyebrow>{item.tagline}</Eyebrow>
             </Reveal>
             <Reveal delay={80}>
-              <h2 className="mt-5 font-display text-4xl leading-tight text-coal-900 md:text-5xl font-bold tracking-tight">{d.strengthsTitle}</h2>
+              <h2 className="mt-5 font-display text-4xl leading-tight text-coal-900 md:text-5xl font-extrabold tracking-tight">{d.strengthsTitle}</h2>
             </Reveal>
           </div>
           <dl className="grid gap-10 sm:grid-cols-3 lg:col-span-8">
             {item.strengths.map((s, i) => (
               <Reveal key={s.title} delay={i * 100} className="border-t border-coal-900/20 pt-6">
-                <dt className="font-display text-xl text-coal-900 font-bold tracking-tight">{s.title}</dt>
+                <dt className="font-display text-xl text-coal-900 font-extrabold tracking-tight">{s.title}</dt>
                 <dd className="mt-3 text-sm leading-relaxed text-ink/65">{s.body}</dd>
               </Reveal>
             ))}
@@ -108,7 +108,7 @@ export default async function DivisionPage({ params }: Props) {
         <Link href={href(locale, divisionPath(nextSlug))} className="group container-x flex items-center justify-between gap-6 py-16 md:py-20">
           <div>
             <p className="eyebrow text-accent-dark">{t.common.next}</p>
-            <p className="mt-3 font-display text-3xl text-coal-900 transition-colors group-hover:text-accent-dark md:text-5xl font-bold tracking-tight">{d.items[nextSlug].name}</p>
+            <p className="mt-3 font-display text-3xl text-coal-900 transition-colors group-hover:text-accent-dark md:text-5xl font-extrabold tracking-tight">{d.items[nextSlug].name}</p>
           </div>
           <span className="flex h-16 w-16 shrink-0 items-center justify-center rounded-full border border-coal-900/20 transition-all duration-500 group-hover:border-accent group-hover:bg-accent md:h-20 md:w-20">
             <ArrowRight className="h-6 w-6 text-coal-900" />

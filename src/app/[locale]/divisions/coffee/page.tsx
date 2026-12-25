@@ -54,7 +54,7 @@ export default async function CoffeeExport({ params }: Props) {
                 {c.story.facts.map((f) => (
                   <div key={f.label} className="bg-ivory p-5 md:p-6">
                     <dt className="eyebrow text-accent-dark">{f.label}</dt>
-                    <dd className="mt-2 font-display text-xl text-coal-900 md:text-2xl font-bold tracking-tight">{f.value}</dd>
+                    <dd className="mt-2 font-display text-xl text-coal-900 md:text-2xl font-extrabold tracking-tight">{f.value}</dd>
                   </div>
                 ))}
               </dl>
@@ -77,7 +77,7 @@ export default async function CoffeeExport({ params }: Props) {
             {c.process.steps.map((s, i) => (
               <Reveal as="li" key={s.title} delay={i * 90} className="bg-coal-950/90 p-7 backdrop-blur-sm md:p-8">
                 <span className="font-display text-4xl font-extralight text-accent">{String(i + 1).padStart(2, "0")}</span>
-                <h3 className="mt-6 font-display text-xl text-crema font-bold tracking-tight">{s.title}</h3>
+                <h3 className="mt-6 font-display text-xl text-crema font-extrabold tracking-tight">{s.title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-crema/60">{s.body}</p>
               </Reveal>
             ))}
@@ -93,7 +93,7 @@ export default async function CoffeeExport({ params }: Props) {
             {c.profiles.items.map((p, i) => (
               <Reveal key={p.name} delay={i * 120}>
                 <article className={`relative h-full overflow-hidden rounded-sm p-10 md:p-12 ${i === 0 ? "bg-coal-900" : "bg-coal-800"}`}>
-                  <h3 className="font-display text-3xl text-crema font-bold tracking-tight">{p.name}</h3>
+                  <h3 className="font-display text-3xl text-crema font-extrabold tracking-tight">{p.name}</h3>
                   <p className="mt-4 max-w-sm leading-relaxed text-crema/70">{p.body}</p>
                   <ul className="mt-10 flex flex-wrap gap-2">
                     {p.notes.map((n) => (
@@ -115,7 +115,7 @@ export default async function CoffeeExport({ params }: Props) {
               </span>
               <div>
                 <p className="eyebrow text-accent-dark">{c.award.eyebrow}</p>
-                <h3 className="mt-2 font-display text-2xl text-coal-900 font-bold tracking-tight">{c.award.title}</h3>
+                <h3 className="mt-2 font-display text-2xl text-coal-900 font-extrabold tracking-tight">{c.award.title}</h3>
                 <p className="mt-2 leading-relaxed text-ink/65">{c.award.body}</p>
               </div>
             </div>
@@ -131,7 +131,7 @@ export default async function CoffeeExport({ params }: Props) {
             {c.offer.items.map((o, i) => (
               <Reveal key={o.title} delay={i * 100}>
                 <Photo name={offerImages[i]} tone={i === 1 ? "forest" : "coal"} sizes="(min-width: 768px) 44vw, 133vw" className="aspect-[4/3] rounded-sm" />
-                <h3 className="mt-6 font-display text-2xl text-coal-900 font-bold tracking-tight">{o.title}</h3>
+                <h3 className="mt-6 font-display text-2xl text-coal-900 font-extrabold tracking-tight">{o.title}</h3>
                 <p className="mt-3 leading-relaxed text-ink/65">{o.body}</p>
               </Reveal>
             ))}
@@ -144,7 +144,7 @@ export default async function CoffeeExport({ params }: Props) {
         <Link href={href(locale, divisionPath(nextSlug))} className="group container-x flex items-center justify-between gap-6 py-16 md:py-20">
           <div>
             <p className="eyebrow text-accent-dark">{t.common.next}</p>
-            <p className="mt-3 font-display text-3xl text-coal-900 transition-colors group-hover:text-accent-dark md:text-5xl font-bold tracking-tight">{t.divisions.items[nextSlug].name}</p>
+            <p className="mt-3 font-display text-3xl text-coal-900 transition-colors group-hover:text-accent-dark md:text-5xl font-extrabold tracking-tight">{t.divisions.items[nextSlug].name}</p>
           </div>
           <span className="flex h-16 w-16 shrink-0 items-center justify-center rounded-full border border-coal-900/20 transition-all duration-500 group-hover:border-accent group-hover:bg-accent md:h-20 md:w-20">
             <ArrowRight className="h-6 w-6 text-coal-900" />

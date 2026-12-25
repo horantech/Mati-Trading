@@ -41,7 +41,7 @@ export default async function Contact({ params }: Props) {
       <section className="bg-ivory py-20 md:py-32">
         <div className="container-x grid gap-16 lg:grid-cols-12 lg:gap-20">
           <Reveal className="lg:col-span-7">
-            <h2 className="font-display text-3xl text-coal-900 md:text-4xl font-bold tracking-tight">{c.form.title}</h2>
+            <h2 className="font-display text-3xl text-coal-900 md:text-4xl font-extrabold tracking-tight">{c.form.title}</h2>
             <div className="hairline mt-6 mb-10 w-24 opacity-70" style={{ background: "var(--color-accent)" }} />
             <ContactForm t={c.form} divisions={divisions} endpointEmail={site.formEmail} ccEmail={site.formCc} />
           </Reveal>
